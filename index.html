@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小杨杨男士SPA会馆</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Microsoft YaHei",sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 40px;
+    background:#d4af37;
+    color:#111;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:50px;
+    color:#d4af37;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1d1d1d;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#ccc;
+    line-height:1.8;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text p{
+    color:#ccc;
+    line-height:2;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:#1d1d1d;
+    padding:40px;
+    border-radius:20px;
+}
+
+.contact h3{
+    margin:15px 0;
+    color:#d4af37;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:25px;
+    color:#777;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>小杨杨男士SPA会馆</h1>
+        <p>专业按摩 · 精致护理 · 私密舒适空间</p>
+        <a href="#contact" class="btn">立即预约</a>
+    </div>
+</header>
+
+<section>
+    <h2 class="title">特色服务</h2>
+
+```
+<div class="services">
+
+    <div class="card">
+        <h3>精油舒压</h3>
+        <p>
+            专业技师通过精油按摩帮助舒缓身体疲劳，
+            放松肌肉，改善睡眠质量。
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>肩颈护理</h3>
+        <p>
+            针对久坐办公及长期低头人群，
+            深度放松肩颈部位。
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>全身SPA</h3>
+        <p>
+            舒适环境结合专业手法，
+            提供高品质身心放松体验。
+        </p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section>
+    <h2 class="title">关于我们</h2>
+
+```
+<div class="about">
+    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1200">
+
+    <div class="about-text">
+        <p>
+            小杨杨男士SPA会馆致力于打造高端、
+            私密、舒适的男士健康护理空间。
+            我们拥有专业服务团队和优雅环境，
+            为顾客提供高品质放松体验。
+        </p>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="contact">
+    <h2 class="title">联系我们</h2>
+
+```
+<div class="contact-box">
+    <h3>预约电话</h3>
+    <p>+959678121259</p>
+
+    <h3>飞机预约</h3>
+    <p>Telegram：@ys9116</p>
+
+    <h3>营业时间</h3>
+    <p>10:00 - 24:00</p>
+
+    <h3>门店地址</h3>
+    <p>新泰昌</p>
+</div>
+```
+
+</section>
+
+<footer>
+    © 2026 小杨杨男士SPA会馆 版权所有
+</footer>
+
+</body>
+</html>
